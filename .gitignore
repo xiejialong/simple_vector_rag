@@ -2,3 +2,6 @@
 *.pdf
 *.docx
 *.xlsx
+*.xls
+search_history
+.trae

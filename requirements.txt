@@ -1,0 +1,23 @@
+# Elasticsearch 客户端
+elasticsearch>=8.0.0
+
+# 向量嵌入模型
+sentence-transformers>=2.2.0
+
+# PDF 解析
+pymupdf4llm>=0.0.5
+PyMuPDF>=1.23.0
+
+# DOCX 文档解析
+python-docx>=1.1.0
+
+# Excel 文件处理
+pandas>=2.0.0
+openpyxl>=3.1.0  # pandas 读取 .xlsx 文件需要
+xlrd>=2.0.0      # pandas 读取 .xls 文件需要
+
+# 文本切分
+langchain-text-splitters>=0.0.1
+
+# 可选：HTML 转 PDF（仅 html2pdf.py 工具需要）
+# pdfkit>=1.0.0
